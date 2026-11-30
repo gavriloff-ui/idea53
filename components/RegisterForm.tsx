@@ -1,0 +1,4 @@
+'use client';
+import { useActionState } from 'react';
+import { registerAction, type AuthState } from '@/app/auth-actions';
+export function RegisterForm() { const [state, action, pending] = useActionState<AuthState, FormData>(registerAction, {}); return <form action={action} className="authForm"><label>Имя<input name="name" required autoComplete="name" placeholder="Как к вам обращаться" /></label><label>E-mail<input name="email" type="email" autoComplete="email" required placeholder="you@example.com" /></label><label>Пароль<input name="password" type="password" autoComplete="new-password" required minLength={8} placeholder="Не менее 8 символов" /></label>{state.error && <p className="formError">{state.error}</p>}<button className="button buttonDark wide" disabled={pending}>{pending ? 'Создаём…' : 'Создать аккаунт'}</button></form>; }

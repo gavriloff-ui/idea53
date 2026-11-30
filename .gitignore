@@ -4,3 +4,9 @@ node_modules
 .env.local
 .vercel
 *.log
+.pgdata
+.pglite.log
+.pglite.pid
+.libs
+.pgdata-real
+tests/*.png

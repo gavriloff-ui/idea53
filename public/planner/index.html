@@ -269,8 +269,8 @@ nav{height:64px;background:rgba(250,250,248,.92);backdrop-filter:blur(10px);bord
 <script type="importmap">
 {
   "imports": {
-    "three": "https://unpkg.com/three@0.158.0/build/three.module.js",
-    "three/addons/": "https://unpkg.com/three@0.158.0/examples/jsm/"
+    "three": "/vendor/three/three.module.js",
+    "three/addons/": "/vendor/three/addons/"
   }
 }
 </script>
@@ -361,6 +361,17 @@ const PANEL_T = 8, PANEL_H = 640, PANEL_MODULES = [{ id:'panel-4100', cat:'top',
 const PLINTH_H = 100, PLINTH_T = 16, PLINTH_INSET = 30;
 const PLINTH_MODULES = [{ id:'plinth-2750', cat:'plinth', series:'Цоколь', name:'Цоколь 2750×' + PLINTH_H, w:2750, h:PLINTH_H, d:PLINTH_T, isPlinth:true, price:0 }];
 const MODULES = REAL_MODE ? [...REAL_MODULES, ...FRONT_MODULES, ...TOP_MODULES, ...PANEL_MODULES, ...PLINTH_MODULES] : DEMO_MODULES;
+
+// Демонстрационные цены для модулей, у которых в каталоге не заполнена цена.
+// Формула совпадает с lib/pricing.ts, чтобы смета конструктора и серверный заказ совпадали.
+const MODULE_BASE_PRICE = { base:4800, wall:3200, tall:9000, front:2200, top:3600, plinth:1200 };
+function calcModulePrice(m){
+  const base = MODULE_BASE_PRICE[m.cat] || 3000;
+  const width = Math.max(.5, Math.min(2.5, m.w / 600));
+  const height = m.cat === 'tall' ? Math.max(.8, Math.min(1.4, m.h / 2000)) : 1;
+  return Math.round(base * width * height / 100) * 100;
+}
+MODULES.forEach(m => { if(!m.price) m.price = calcModulePrice(m); });
 const TOP_COLOR = { name:'Столешница графит', code:'—', hex:'#4A4A4A', three:0x4A4A4A };
 
 // Two-level filter config (matches catalog)
@@ -2217,8 +2228,13 @@ window.clearScene = function(){
 };
 
 window.saveConfig = function(){
-  const data = placed.map(p => ({ id: p.mod.id, name: p.mod.name, color: p.colorName, price: p.mod.price }));
-  const json = JSON.stringify({ name:'Моя конфигурация', items: data, total: data.reduce((s,i)=>s+i.price,0) }, null, 2);
+  const data = placed.map(p => ({ id: p.mod.id, name: p.mod.name, cat: p.mod.cat, w: p.mod.w, h: p.mod.h, d: p.mod.d, color: p.colorName, x: p.x, y: p.y, z: p.z }));
+  const payload = { name:'Моя конфигурация', room:{ ...roomConfig }, items: data, createdAt: new Date().toISOString() };
+  if(window.parent !== window){
+    window.parent.postMessage({ type:'IDEA_PROJECT_SAVE', payload }, '*');
+    return;
+  }
+  const json = JSON.stringify({ ...payload, total: data.reduce((s,i)=>s+i.price,0) }, null, 2);
   const blob = new Blob([json], { type:'application/json' });
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a'); a.href = url; a.download = 'configuration.json'; a.click();
@@ -2226,9 +2242,22 @@ window.saveConfig = function(){
 
 window.addToCart = function(){
   if(placed.length === 0){ alert('Добавьте хотя бы один модуль'); return; }
+  const payload = {
+    room: { ...roomConfig },
+    modules: placed.map(p => ({ id:p.mod.id, name:p.mod.name, cat:p.mod.cat, w:p.mod.w, h:p.mod.h, d:p.mod.d, color:p.colorName, x:p.x, y:p.y, z:p.z }))
+  };
+  if(window.parent !== window){
+    window.parent.postMessage({ type:'IDEA_CONFIG_CART', payload }, '*');
+    return;
+  }
   const total = placed.reduce((s,p) => s+p.mod.price, 0);
   alert(`Конфигурация добавлена в корзину!\n${placed.length} модулей на сумму ${total.toLocaleString('ru-RU')} ₽`);
 };
+
+if(new URLSearchParams(location.search).get('embed') === '1'){
+  const embeddedNav = document.querySelector('nav');
+  if(embeddedNav) embeddedNav.style.display = 'none';
+}
 
 function hideHint(){
   document.getElementById('scene-hint').style.display = 'none';

@@ -175,6 +175,7 @@ model Order {
   email        String
   comment      String?
   delivery     Json
+  payment      String      @default("invoice")
   total        Int
   userId       String?
   user         User?       @relation(fields: [userId], references: [id])

@@ -1,3 +1,5 @@
 import type { NextConfig } from 'next';
-const nextConfig: NextConfig = { images: { remotePatterns: [{ protocol: 'https', hostname: 'images.unsplash.com' }] } };
+const nextConfig: NextConfig = {
+  devIndicators: false,
+};
 export default nextConfig;
