@@ -1,0 +1,1 @@
+import Link from 'next/link'; export default function CartPage() { return <main className="emptyPage"><p className="eyebrow">Корзина</p><h1>Ваша корзина<br /><i>пока пуста</i></h1><p>Добавьте готовое решение, товар из каталога или свою конфигурацию из конструктора.</p><Link href="/catalog" className="button buttonDark">Перейти в каталог →</Link></main>; }

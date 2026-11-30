@@ -1,0 +1,1490 @@
+[
+ {
+  "code": "AU 325",
+  "name": "AU 325 ST9 Розовый антик",
+  "hex": "#B88F97",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "odnotonnye-dekory"
+ },
+ {
+  "code": "AU 335",
+  "name": "AU 335 ST9 Красно-коричневый",
+  "hex": "#723E4B",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "odnotonnye-dekory"
+ },
+ {
+  "code": "AU 350",
+  "name": "AU 350 ST9 Сиена Оранж",
+  "hex": "#D25601",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "odnotonnye-dekory"
+ },
+ {
+  "code": "F 186",
+  "name": "F 186 ST9 Бетон Чикаго светлый-серый",
+  "hex": "#9B9692",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "dekory-imitatsiya"
+ },
+ {
+  "code": "F 187",
+  "name": "F 187 ST9 Бетон Чикаго тёмно-серый",
+  "hex": "#5D544E",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "dekory-imitatsiya"
+ },
+ {
+  "code": "F 206",
+  "name": "F 206 ST9 Камень Пьетра Гриджиа черный",
+  "hex": "#1F2527",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "dekory-imitatsiya"
+ },
+ {
+  "code": "F 235",
+  "name": "F 235 ST10 Сланец Скиваро",
+  "hex": "#283036",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "dekory-imitatsiya"
+ },
+ {
+  "code": "F 243",
+  "name": "F 243 ST10 Мрамор Канделла светло-серый",
+  "hex": "#97A49C",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "dekory-imitatsiya"
+ },
+ {
+  "code": "F 323",
+  "name": "F 323 ST20 Кобра бронза",
+  "hex": "#6D5B45",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "dekory-imitatsiya"
+ },
+ {
+  "code": "F 416",
+  "name": "F 416 ST10 Текстиль бежевый",
+  "hex": "#C8BA9D",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "dekory-imitatsiya"
+ },
+ {
+  "code": "F 433",
+  "name": "F 433 ST10 Лён антрацит",
+  "hex": "#7F7671",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "dekory-imitatsiya"
+ },
+ {
+  "code": "F 528",
+  "name": "F 528 ST20 Металл брашированный бронзовый",
+  "hex": "#4E3D2D",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "dekory-imitatsiya"
+ },
+ {
+  "code": "F 685",
+  "name": "F 685 ST10 Акапулько",
+  "hex": "#B09F7D",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "dekory-imitatsiya"
+ },
+ {
+  "code": "F 765",
+  "name": "F 765 ST20 Серебристый матовый",
+  "hex": "#99AA9E",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "dekory-imitatsiya"
+ },
+ {
+  "code": "F 800",
+  "name": "F 800 ST9 Мрамор Кристалл",
+  "hex": "#E4E7DD",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "dekory-imitatsiya"
+ },
+ {
+  "code": "H 1113",
+  "name": "H 1113 ST10 Дуб Канзас коричневый",
+  "hex": "#917653",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "drevesnye-dekory"
+ },
+ {
+  "code": "H 1137",
+  "name": "H 1137 ST12 Дуб Сорано чёрно-коричневый",
+  "hex": "#1E1410",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "drevesnye-dekory"
+ },
+ {
+  "code": "H 1142",
+  "name": "H 1142 ST36 Дуб Сакраменто коричневый",
+  "hex": "#AC8F69",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "sinkhronnye-pory"
+ },
+ {
+  "code": "H 1145",
+  "name": "H 1145 ST10 Дуб Бардолино натуральный",
+  "hex": "#C3A588",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "drevesnye-dekory"
+ },
+ {
+  "code": "H 1176",
+  "name": "H 1176 ST37 Дуб Галифакс белый",
+  "hex": "#D2B9A2",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "sinkhronnye-pory"
+ },
+ {
+  "code": "H 1180",
+  "name": "H 1180 ST37 Дуб Галифакс натуральный",
+  "hex": "#BE9E77",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "sinkhronnye-pory"
+ },
+ {
+  "code": "H 1199",
+  "name": "H 1199 ST12 Дуб термо чёрно-коричневый",
+  "hex": "#221611",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "drevesnye-dekory"
+ },
+ {
+  "code": "H 1223",
+  "name": "H 1223 ST19 Ясень Севилья",
+  "hex": "#E8DFC7",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "drevesnye-dekory"
+ },
+ {
+  "code": "H 1225",
+  "name": "H 1225 ST12 Ясень Тронхейм",
+  "hex": "#EBEAE6",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "drevesnye-dekory"
+ },
+ {
+  "code": "H 1242",
+  "name": "H 1242 ST10 Акация Шеффилд натур.",
+  "hex": "#BD9B74",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "drevesnye-dekory"
+ },
+ {
+  "code": "H 1250",
+  "name": "H 1250 ST36 Ясень Наварра",
+  "hex": "#D6C2AA",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "sinkhronnye-pory"
+ },
+ {
+  "code": "H 1251",
+  "name": "H 1251 ST19 Робиния Брэнсон натуральная коричневая",
+  "hex": "#8F6940",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "drevesnye-dekory"
+ },
+ {
+  "code": "H 1277",
+  "name": "H 1277 ST9 Акация Лэйклэнд светлая",
+  "hex": "#E2CAB0",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "drevesnye-dekory"
+ },
+ {
+  "code": "H 1303",
+  "name": "H 1303 ST12 Дуб бельмонт коричневый",
+  "hex": "#74634B",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "drevesnye-dekory"
+ },
+ {
+  "code": "H 1307",
+  "name": "H 1307 ST19 Орех Вармия коричневый",
+  "hex": "#452D20",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "drevesnye-dekory"
+ },
+ {
+  "code": "H 1312",
+  "name": "H 1312 ST10 Дуб Уайт-Ривер песочно-бежевый",
+  "hex": "#BCB39A",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "drevesnye-dekory"
+ },
+ {
+  "code": "H 1313",
+  "name": "H 1313 ST10 Дуб Уайт-Ривер серо-коричневый",
+  "hex": "#676C6A",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "drevesnye-dekory"
+ },
+ {
+  "code": "H 1316",
+  "name": "H 1316 ST17 Дуб текстурный",
+  "hex": "#BF956F",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "drevesnye-dekory"
+ },
+ {
+  "code": "H 1318",
+  "name": "H 1318 ST10 Дикий Дуб натуральный",
+  "hex": "#B08F63",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "drevesnye-dekory"
+ },
+ {
+  "code": "H 1330",
+  "name": "H 1330 ST10 Дуб Санта-Фе винтаж",
+  "hex": "#61543C",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "drevesnye-dekory"
+ },
+ {
+  "code": "H 1334",
+  "name": "H 1334 ST9 Дуб Сорано натуральный светлый",
+  "hex": "#E2AD7D",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "drevesnye-dekory"
+ },
+ {
+  "code": "H 1344",
+  "name": "H 1344 ST32 Дуб Шерман коньяк коричневый",
+  "hex": "#7C5A30",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "sinkhronnye-pory"
+ },
+ {
+  "code": "H 1346",
+  "name": "H 1346 ST32 Дуб Шерман антрацит",
+  "hex": "#1E1C1F",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "sinkhronnye-pory"
+ },
+ {
+  "code": "H 1362",
+  "name": "H 1362 ST12 Дуб Барония светлый",
+  "hex": "#B6A084",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "drevesnye-dekory"
+ },
+ {
+  "code": "H 1367",
+  "name": "H 1367 ST40 Дуб Каселла натур.светлый",
+  "hex": "#C2A67F",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "sinkhronnye-pory"
+ },
+ {
+  "code": "H 1385",
+  "name": "H 1385 ST40 Дуб Каселла натур.",
+  "hex": "#A37D57",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "sinkhronnye-pory"
+ },
+ {
+  "code": "H 1386",
+  "name": "H 1386 ST40 Дуб Каселла коричневый",
+  "hex": "#76563E",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "sinkhronnye-pory"
+ },
+ {
+  "code": "H 1399",
+  "name": "H 1399 ST10 Дуб Денвер трюфель",
+  "hex": "#8A6E5C",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "drevesnye-dekory"
+ },
+ {
+  "code": "H 1401",
+  "name": "H 1401 ST22 Сосна Касцина",
+  "hex": "#D9D4CB",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "drevesnye-dekory"
+ },
+ {
+  "code": "H 1424",
+  "name": "H 1424 ST22 Файнлайн крем",
+  "hex": "#F8EEDD",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "drevesnye-dekory"
+ },
+ {
+  "code": "H 1486",
+  "name": "H 1486 ST36 Сосна Пасадена",
+  "hex": "#746B64",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "sinkhronnye-pory"
+ },
+ {
+  "code": "H 1487",
+  "name": "H 1487 ST22 Пихта Брамберг",
+  "hex": "#B3926F",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "drevesnye-dekory"
+ },
+ {
+  "code": "H 1582",
+  "name": "H 1582 ST15 Бук Эльмау",
+  "hex": "#DAA771",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "drevesnye-dekory"
+ },
+ {
+  "code": "H 1708",
+  "name": "H 1708",
+  "hex": "#AF8D72",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 2033",
+  "name": "H 2033",
+  "hex": "#553819",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 3012",
+  "name": "H 3012",
+  "hex": "#C5A374",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 3156 ST12",
+  "name": "H 3156 ST12 Дуб Корбридж серый",
+  "hex": "#998270",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 3157 ST12",
+  "name": "H 3157 ST12 Дуб Винченца",
+  "hex": "#CEB088",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 3170 ST12",
+  "name": "H 3170 ST12 Дуб Кендал натуральный",
+  "hex": "#B99A7B",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 3322",
+  "name": "H 3322",
+  "hex": "#BA9D7B",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 3700",
+  "name": "H 3700",
+  "hex": "#AE8F6F",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 3702",
+  "name": "H 3702",
+  "hex": "#69533D",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 3786",
+  "name": "H 3786",
+  "hex": "#9B7A64",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 3787",
+  "name": "H 3787",
+  "hex": "#654633",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 7586",
+  "name": "H 7586",
+  "hex": "#5F402C",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 1636 ST12",
+  "name": "H 1636 ST12 Вишня Локарно",
+  "hex": "#B66D3B",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 3131",
+  "name": "H 3131 Дуб Давос натуральный",
+  "hex": "#CAAA85",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 3133",
+  "name": "H 3133 Дуб Давос трюфель",
+  "hex": "#7B6252",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 3154 ST36",
+  "name": "H 3154 ST36 Дуб Чарльстон тёмно коричневый",
+  "hex": "#724E34",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 3395",
+  "name": "H 3395 Дуб Корбридж натуральный",
+  "hex": "#CC925C",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 3398",
+  "name": "H 3398 Дуб Кендал коньяк",
+  "hex": "#9C653C",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 3450",
+  "name": "H 3450 Флитвуд белый",
+  "hex": "#E7D5C0",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 3453",
+  "name": "H 3453 Флитвуд серая лава",
+  "hex": "#5C4F4A",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 3730",
+  "name": "H 3730 Гикори натуральный",
+  "hex": "#C59D6C",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 3840",
+  "name": "H 3840 Клён Мандал натуральный",
+  "hex": "#EAC29A",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 3860",
+  "name": "H 3860 Клён сахарный шампань",
+  "hex": "#E9C9AF",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 1710",
+  "name": "H 1710",
+  "hex": "#D1BA9B",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 1714",
+  "name": "H 1714",
+  "hex": "#563924",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 3146",
+  "name": "H 3146",
+  "hex": "#9A9984",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 3176",
+  "name": "H 3176",
+  "hex": "#6C5841",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 3190",
+  "name": "H 3190",
+  "hex": "#27282A",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 3303",
+  "name": "H 3303",
+  "hex": "#BD9D71",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 3430",
+  "name": "H 3430",
+  "hex": "#D4C5B2",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 3710",
+  "name": "H 3710",
+  "hex": "#62543C",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "U 201",
+  "name": "U 201",
+  "hex": "#B1AA9C",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "U 220",
+  "name": "U 220",
+  "hex": "#EDE3D9",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "U 250",
+  "name": "U 250",
+  "hex": "#A88A6E",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "U 669",
+  "name": "U 669",
+  "hex": "#7A7A70",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "U 755",
+  "name": "U 755",
+  "hex": "#463D3E",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "U 763",
+  "name": "U 763",
+  "hex": "#BAB2A7",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "U 767 ST9",
+  "name": "U 767 ST9 Кубанит серый",
+  "hex": "#70766A",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "U 788 ST9",
+  "name": "U 788 ST9 Арктика серый",
+  "hex": "#7E7A7B",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "U 830",
+  "name": "U 830",
+  "hex": "#C16D51",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "U 727",
+  "name": "U 727 Серый камень",
+  "hex": "#8D847F",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "U 732",
+  "name": "U 732 Серый пыльный",
+  "hex": "#858583",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "U 818",
+  "name": "U 818 Тёмно коричневый",
+  "hex": "#473529",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "U 963",
+  "name": "U 963 Диамант серый",
+  "hex": "#3E3530",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "U 636",
+  "name": "U 636",
+  "hex": "#8E9998",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "U 780",
+  "name": "U 780",
+  "hex": "#5E7A7E",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "U 968",
+  "name": "U 968",
+  "hex": "#1D2932",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "U 998",
+  "name": "U 998",
+  "hex": "#020307",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "W 1100",
+  "name": "W 1100 Белый Альпийский",
+  "hex": "#FDFEF8",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 1715",
+  "name": "H 1715",
+  "hex": "#B98668",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 1732",
+  "name": "H 1732",
+  "hex": "#DFCAA1",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 1910",
+  "name": "H 1910",
+  "hex": "#CC9B63",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 3003",
+  "name": "H 3003",
+  "hex": "#4A4C45",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 3043",
+  "name": "H 3043",
+  "hex": "#0E0C0E",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 305",
+  "name": "H 305",
+  "hex": "#AD9B81",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 309",
+  "name": "H 309",
+  "hex": "#533E31",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 3152",
+  "name": "H 3152",
+  "hex": "#DDB288",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 3195",
+  "name": "H 3195",
+  "hex": "#E6ECE0",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 3197",
+  "name": "H 3197",
+  "hex": "#888F89",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 3198",
+  "name": "H 3198",
+  "hex": "#494A44",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 3317",
+  "name": "H 3317",
+  "hex": "#9D7959",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 3359",
+  "name": "H 3359",
+  "hex": "#AC906E",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 1615",
+  "name": "H 1615 Вишня Романа распил",
+  "hex": "#BC916C",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 1733",
+  "name": "H 1733 Берёза Май-Нау",
+  "hex": "#FCE2BF",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 3309 ST28",
+  "name": "H 3309 ST28 Дуб Гладстоун песочный",
+  "hex": "#C9AB8A",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 3325 ST28",
+  "name": "H 3325 ST28 Дуб Гладстоун табак",
+  "hex": "#625247",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 3331",
+  "name": "H 3331 Дуб Небраска натуральный",
+  "hex": "#C0A17C",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "H 3734",
+  "name": "H 3734 Орех Дижон",
+  "hex": "#8E633C",
+  "type": "decor",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "U 115",
+  "name": "U 115",
+  "hex": "#EDE1C1",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "U 125",
+  "name": "U 125",
+  "hex": "#DFB482",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "U 163",
+  "name": "U 163",
+  "hex": "#DEA42A",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "U 211",
+  "name": "U 211",
+  "hex": "#A5998F",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "U 502",
+  "name": "U 502",
+  "hex": "#416D86",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "U 540",
+  "name": "U 540",
+  "hex": "#83ADBA",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "U 599",
+  "name": "U 599",
+  "hex": "#132031",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "U 638",
+  "name": "U 638",
+  "hex": "#B1BC97",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "U 665",
+  "name": "U 665",
+  "hex": "#375B51",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "U 699",
+  "name": "U 699",
+  "hex": "#102A18",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "U 705",
+  "name": "U 705",
+  "hex": "#DBD4C6",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "U 740",
+  "name": "U 740",
+  "hex": "#8B7E6E",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "U 960",
+  "name": "U 960",
+  "hex": "#696662",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "U 104 ST15",
+  "name": "U 104 ST15 Алебастр",
+  "hex": "#FEF8E2",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "U 156",
+  "name": "U 156 Бежевый песок",
+  "hex": "#E6D5C3",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "U 311",
+  "name": "U 311 Бургундия",
+  "hex": "#741012",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "U 321",
+  "name": "U 321 Красный китайский",
+  "hex": "#C9181E",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "U 525",
+  "name": "U 525 Морской синий",
+  "hex": "#005BA9",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "U 630",
+  "name": "U 630 Лайм",
+  "hex": "#ABC84A",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "U 702 ST9",
+  "name": "U 702 ST9 Кашемир",
+  "hex": "#D8CBBB",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "U 708",
+  "name": "U 708 Светло-серый",
+  "hex": "#D0D0C8",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "U 741 ST9",
+  "name": "U 741 ST9 Лава",
+  "hex": "#5F5651",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "U 748 ST9",
+  "name": "U 748 ST9 Трюфель",
+  "hex": "#685A51",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "U 961",
+  "name": "U 961 Чёрный графит",
+  "hex": "#3C3C3E",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "U 999",
+  "name": "U 999 Чёрный",
+  "hex": "#080607",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "W 960",
+  "name": "W 960",
+  "hex": "#F3F6EB",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "W 1000 ST26 ST18",
+  "name": "W 1000 ST26 ST18 Белый премиум",
+  "hex": "#F6F6EE",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "W 1000 ST9",
+  "name": "W 1000 ST9 Белый премиум",
+  "hex": "#FDFEF8",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "W 1200 ST9",
+  "name": "W 1200 ST9 Фарфор",
+  "hex": "#F8F0E5",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "W 980",
+  "name": "W 980 Белый платиновый",
+  "hex": "#FEFAEE",
+  "type": "solid",
+  "mat": "ЛДСП",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "МДФ R 001",
+  "name": "МДФ R 001",
+  "hex": "#FEFDFC",
+  "type": "mdf",
+  "mat": "МДФ",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "МДФ R 002",
+  "name": "МДФ R 002",
+  "hex": "#FEFEFE",
+  "type": "mdf",
+  "mat": "МДФ",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "МДФ R 003",
+  "name": "МДФ R 003",
+  "hex": "#FEFBF8",
+  "type": "mdf",
+  "mat": "МДФ",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "МДФ R 004",
+  "name": "МДФ R 004",
+  "hex": "#B9BDBB",
+  "type": "mdf",
+  "mat": "МДФ",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "МДФ R 005",
+  "name": "МДФ R 005",
+  "hex": "#3A3C39",
+  "type": "mdf",
+  "mat": "МДФ",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "МДФ R 006",
+  "name": "МДФ R 006",
+  "hex": "#FEFDFC",
+  "type": "mdf",
+  "mat": "МДФ",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "МДФ R 007",
+  "name": "МДФ R 007",
+  "hex": "#FEFEFE",
+  "type": "mdf",
+  "mat": "МДФ",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "МДФ R 008",
+  "name": "МДФ R 008",
+  "hex": "#FEFBF8",
+  "type": "mdf",
+  "mat": "МДФ",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "МДФ R 009",
+  "name": "МДФ R 009",
+  "hex": "#B9BDBB",
+  "type": "mdf",
+  "mat": "МДФ",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "МДФ R 010",
+  "name": "МДФ R 010",
+  "hex": "#3A3C39",
+  "type": "mdf",
+  "mat": "МДФ",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "МДФ R 011",
+  "name": "МДФ R 011",
+  "hex": "#D3D2BB",
+  "type": "mdf",
+  "mat": "МДФ",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "МДФ R 012",
+  "name": "МДФ R 012",
+  "hex": "#879E99",
+  "type": "mdf",
+  "mat": "МДФ",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "МДФ R 013",
+  "name": "МДФ R 013",
+  "hex": "#A58A89",
+  "type": "mdf",
+  "mat": "МДФ",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "МДФ R 014",
+  "name": "МДФ R 014",
+  "hex": "#9E958B",
+  "type": "mdf",
+  "mat": "МДФ",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "МДФ R 015",
+  "name": "МДФ R 015",
+  "hex": "#4C4947",
+  "type": "mdf",
+  "mat": "МДФ",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "МДФ R 016",
+  "name": "МДФ R 016",
+  "hex": "#4E5B56",
+  "type": "mdf",
+  "mat": "МДФ",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "МДФ R 017",
+  "name": "МДФ R 017",
+  "hex": "#6D8183",
+  "type": "mdf",
+  "mat": "МДФ",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "МДФ R 018",
+  "name": "МДФ R 018",
+  "hex": "#884C30",
+  "type": "mdf",
+  "mat": "МДФ",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "МДФ R 019",
+  "name": "МДФ R 019",
+  "hex": "#DBBC7D",
+  "type": "mdf",
+  "mat": "МДФ",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "МДФ R 020",
+  "name": "МДФ R 020",
+  "hex": "#CFDADC",
+  "type": "mdf",
+  "mat": "МДФ",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "МДФ U 125",
+  "name": "МДФ U 125",
+  "hex": "#E5C091",
+  "type": "mdf",
+  "mat": "МДФ",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "МДФ U 201",
+  "name": "МДФ U 201",
+  "hex": "#B2AA9C",
+  "type": "mdf",
+  "mat": "МДФ",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "МДФ U 232",
+  "name": "МДФ U 232",
+  "hex": "#C69886",
+  "type": "mdf",
+  "mat": "МДФ",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "МДФ U 335",
+  "name": "МДФ U 335",
+  "hex": "#84534B",
+  "type": "mdf",
+  "mat": "МДФ",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "МДФ U 420",
+  "name": "МДФ U 420",
+  "hex": "#937E94",
+  "type": "mdf",
+  "mat": "МДФ",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "МДФ U 545",
+  "name": "МДФ U 545",
+  "hex": "#445565",
+  "type": "mdf",
+  "mat": "МДФ",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "МДФ U 565",
+  "name": "МДФ U 565",
+  "hex": "#264A59",
+  "type": "mdf",
+  "mat": "МДФ",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "МДФ U 575",
+  "name": "МДФ U 575",
+  "hex": "#14253F",
+  "type": "mdf",
+  "mat": "МДФ",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "МДФ U 608",
+  "name": "МДФ U 608",
+  "hex": "#C9D2C0",
+  "type": "mdf",
+  "mat": "МДФ",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "МДФ U 640",
+  "name": "МДФ U 640",
+  "hex": "#96936C",
+  "type": "mdf",
+  "mat": "МДФ",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "МДФ U 699",
+  "name": "МДФ U 699",
+  "hex": "#192E25",
+  "type": "mdf",
+  "mat": "МДФ",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "МДФ U 717",
+  "name": "МДФ U 717",
+  "hex": "#B6AB97",
+  "type": "mdf",
+  "mat": "МДФ",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "МДФ U 740",
+  "name": "МДФ U 740",
+  "hex": "#897F73",
+  "type": "mdf",
+  "mat": "МДФ",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "МДФ U 750",
+  "name": "МДФ U 750",
+  "hex": "#D0C7B8",
+  "type": "mdf",
+  "mat": "МДФ",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "МДФ U 780",
+  "name": "МДФ U 780",
+  "hex": "#6F787C",
+  "type": "mdf",
+  "mat": "МДФ",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "МДФ U 960",
+  "name": "МДФ U 960",
+  "hex": "#616060",
+  "type": "mdf",
+  "mat": "МДФ",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "МДФ U 963",
+  "name": "МДФ U 963",
+  "hex": "#404040",
+  "type": "mdf",
+  "mat": "МДФ",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "МДФ U 968",
+  "name": "МДФ U 968",
+  "hex": "#2E2F33",
+  "type": "mdf",
+  "mat": "МДФ",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "МДФ U 999",
+  "name": "МДФ U 999",
+  "hex": "#010307",
+  "type": "mdf",
+  "mat": "МДФ",
+  "src": "basisrf.ru"
+ },
+ {
+  "code": "МДФ W 1000",
+  "name": "МДФ W 1000",
+  "hex": "#FBFCF3",
+  "type": "mdf",
+  "mat": "МДФ",
+  "src": "basisrf.ru"
+ }
+]

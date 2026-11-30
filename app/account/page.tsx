@@ -1,0 +1,1 @@
+import Link from 'next/link'; export default function AccountPage() { return <main className="emptyPage"><p className="eyebrow">Личный кабинет</p><h1>Всё для вашего<br /><i>интерьера</i></h1><p>История заказов, сохранённые проекты и избранные решения будут доступны после входа.</p><Link href="/catalog" className="button buttonDark">Выбрать мебель →</Link></main>; }

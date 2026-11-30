@@ -1,0 +1,202 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+enum Role {
+  CUSTOMER
+  MANAGER
+  ADMIN
+}
+
+enum OrderStatus {
+  NEW
+  CONFIRMED
+  IN_PRODUCTION
+  READY
+  SHIPPED
+  COMPLETED
+  CANCELLED
+}
+
+model User {
+  id            String         @id @default(cuid())
+  email         String         @unique
+  name          String?
+  passwordHash  String?
+  role          Role           @default(CUSTOMER)
+  createdAt     DateTime       @default(now())
+  updatedAt     DateTime       @updatedAt
+  savedProjects SavedProject[]
+  favorites     Favorite[]
+  orders        Order[]
+}
+
+model RoomType {
+  id        String     @id @default(cuid())
+  slug      String     @unique
+  name      String
+  products  Product[]
+  solutions Solution[]
+}
+
+model Category {
+  id       String    @id @default(cuid())
+  slug     String    @unique
+  name     String
+  products Product[]
+}
+
+model Series {
+  id       String    @id @default(cuid())
+  slug     String    @unique
+  name     String
+  products Product[]
+}
+
+model Product {
+  id            String         @id @default(cuid())
+  slug          String         @unique
+  article       String?
+  name          String
+  description   String         @db.Text
+  price         Int
+  images        Json           @default("[]")
+  dimensions    Json?
+  published     Boolean        @default(false)
+  roomId        String
+  room          RoomType       @relation(fields: [roomId], references: [id])
+  categoryId    String?
+  category      Category?      @relation(fields: [categoryId], references: [id])
+  seriesId      String?
+  series        Series?        @relation(fields: [seriesId], references: [id])
+  modules       Module[]
+  createdAt     DateTime       @default(now())
+  updatedAt     DateTime       @updatedAt
+  solutionItems SolutionItem[]
+  favorites     Favorite[]
+  orderItems    OrderItem[]
+}
+
+model Module {
+  id            String         @id @default(cuid())
+  article       String?        @unique
+  name          String
+  width         Int
+  height        Int
+  depth         Int
+  price         Int            @default(0)
+  geometry      Json
+  productId     String?
+  product       Product?       @relation(fields: [productId], references: [id])
+  createdAt     DateTime       @default(now())
+  solutionItems SolutionItem[]
+}
+
+model FacadeColor {
+  id        String  @id @default(cuid())
+  code      String  @unique
+  name      String
+  hex       String
+  material  String?
+  colorType String?
+  active    Boolean @default(true)
+}
+
+model Banner {
+  id       String    @id @default(cuid())
+  title    String
+  subtitle String?
+  image    String
+  href     String?
+  sort     Int       @default(0)
+  active   Boolean   @default(true)
+  startsAt DateTime?
+  endsAt   DateTime?
+}
+
+model Solution {
+  id          String         @id @default(cuid())
+  slug        String         @unique
+  name        String
+  description String         @db.Text
+  price       Int
+  images      Json           @default("[]")
+  published   Boolean        @default(false)
+  roomId      String
+  room        RoomType       @relation(fields: [roomId], references: [id])
+  items       SolutionItem[]
+}
+
+model SolutionItem {
+  id         String   @id @default(cuid())
+  quantity   Int      @default(1)
+  solutionId String
+  solution   Solution @relation(fields: [solutionId], references: [id], onDelete: Cascade)
+  productId  String?
+  product    Product? @relation(fields: [productId], references: [id])
+  moduleId   String?
+  module     Module?  @relation(fields: [moduleId], references: [id])
+}
+
+model SavedProject {
+  id        String   @id @default(cuid())
+  name      String
+  room      Json
+  config    Json
+  total     Int      @default(0)
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Favorite {
+  id        String  @id @default(cuid())
+  userId    String
+  user      User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  productId String
+  product   Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, productId])
+}
+
+model Order {
+  id           String      @id @default(cuid())
+  number       String      @unique
+  status       OrderStatus @default(NEW)
+  customerName String
+  phone        String
+  email        String
+  comment      String?
+  delivery     Json
+  total        Int
+  userId       String?
+  user         User?       @relation(fields: [userId], references: [id])
+  items        OrderItem[]
+  createdAt    DateTime    @default(now())
+  updatedAt    DateTime    @updatedAt
+}
+
+model OrderItem {
+  id        String   @id @default(cuid())
+  name      String
+  unitPrice Int
+  quantity  Int      @default(1)
+  config    Json?
+  orderId   String
+  order     Order    @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  productId String?
+  product   Product? @relation(fields: [productId], references: [id])
+}
+
+model Setting {
+  key       String   @id
+  value     Json
+  updatedAt DateTime @updatedAt
+}

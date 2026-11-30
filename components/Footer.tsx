@@ -1,0 +1,2 @@
+import Link from 'next/link';
+export function Footer() { return <footer className="footer"><div><div className="footerBrand">ИДЕЯ</div><p>Модульная мебель, которую легко собрать под свой дом.</p></div><div><b>Каталог</b><Link href="/catalog/kitchen">Кухни</Link><Link href="/catalog/living">Гостиные</Link><Link href="/catalog/bedroom">Спальни</Link><Link href="/catalog/wardrobe">Гардеробные</Link></div><div><b>Помощь</b><a href="mailto:hello@idea-mebel.ru">hello@idea-mebel.ru</a><a href="tel:+78000000000">8 800 000-00-00</a><span>Ежедневно, 9:00–21:00</span></div></footer>; }
